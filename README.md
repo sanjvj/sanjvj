@@ -62,7 +62,7 @@ Full-stack software developer based in **Tamil Nadu, India**, building productio
       <code>Electron</code> <code>React</code> <code>Node.js</code> <code>Firebase</code> <code>Cloudflare R2</code>
     </td>
     <td width="33%" valign="top">
-      <h4>🧵 Shanthi Garments ERP</h4>
+      <h4><a href="https://github.com/sanjvj/shanthi-garments-erp" target="_blank" rel="noreferrer">🧵 Shanthi Garments ERP</a></h4>
       <sub><b>Textile Manufacturing ERP</b></sub>
       <p>
         Covers 9 operational stages across 12 modules with a metadata-driven JSONB model, custom recursive-descent formula parser, automated piece-rate payroll PDFs, and bcrypt PIN shop-floor kiosk.
