@@ -70,7 +70,7 @@ Full-stack software developer based in **Tamil Nadu, India**, building productio
       <code>React</code> <code>TypeScript</code> <code>TanStack Start</code> <code>Supabase</code> <code>PostgreSQL</code>
     </td>
     <td width="33%" valign="top">
-      <h4><a href="https://github.com/sanjvj/Annapoorna-mithais" target="_blank" rel="noreferrer">🍬 Annapoorna Mithai</a></h4>
+      <h4><a href="https://github.com/sanjvj/annapoorna-mithai" target="_blank" rel="noreferrer">🍬 Annapoorna Mithai</a></h4>
       <sub><b>Headless D2C E-Commerce Storefront</b> (<a href="https://annapoorna-mithais.vercel.app" target="_blank" rel="noreferrer">Live</a>)</sub>
       <p>
         Headless Shopify storefront with Razorpay signature verification, multi-recipient split gifting orders, row-locked PostgreSQL loyalty ledger, and Zod boundary validation.
